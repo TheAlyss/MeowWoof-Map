@@ -34,11 +34,6 @@ An Android (Java + XML) mobile application paired with a custom PHP + MySQL web 
 MeowWoofMap/
 ├── .gitignore                          # Excludes local.properties & web-server/config.php
 ├── README.md                           # Setup, hosting, API & group documentation
-├── PLAN.md                             # Project architecture & rubric checklist
-├── design-system/meowwoof-map/         # UI/UX design tokens (MASTER.md)
-├── docs/
-│   ├── REPORT_OUTLINE.md               # 8-page written report structure & guidelines
-│   └── VIDEO_SCRIPT.md                 # 8–12 min YouTube demo script for 5 members
 ├── app/                                # Android Studio project (Java 11 + XML Views)
 │   └── src/main/java/com/ict602/meowwoofmap/
 │       ├── MainActivity.java
@@ -179,7 +174,7 @@ Accepts `application/json` (or standard form POST) and returns `201 Created` wit
 
 ## Screenshots
 
-*(Add screenshots of the Map screen, Custom Info Window, Report form, About page, and Web Dashboard in `docs/screenshots/` and link them here.)*
+*(Add screenshots of the Map screen, Custom Info Window, Report form, About page, and Web Dashboard in `screenshots/` and link them here.)*
 
 ---
 

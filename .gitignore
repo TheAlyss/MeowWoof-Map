@@ -21,3 +21,8 @@ web-server/.env
 # Machine-specific IDE config
 .idea/
 
+# Local planning & draft notes (kept locally only)
+PLAN.md
+design-system/
+docs/
+
