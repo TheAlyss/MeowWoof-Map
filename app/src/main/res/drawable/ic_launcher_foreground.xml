@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Soft shadow beneath map pin inside safe zone -->
+    <path
+        android:fillColor="#28134E4A"
+        android:pathData="M43,82.5a11,3.2 0 1,0 22,0a11,3.2 0 1,0 -22,0z" />
+
+    <!-- Subtle cat pointed ear (top-left) and dog rounded ear (top-right) on pin crown -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M36,34.5 L34.5,24.5 Q34.2,22.2 36.4,23.2 L45.5,28.5 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M62.5,28.5 L71.4,23.8 Q74.8,22.5 74.2,26.8 L72.2,35.2 Z" />
+
+    <!-- White map pin silhouette centered safely within 21..87 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,26.5 C40.5,26.5 30,36.8 30,49.8 C30,63.2 44.5,75.2 52.3,81.4 C53.3,82.2 54.7,82.2 55.7,81.4 C63.5,75.2 78,63.2 78,49.8 C78,36.8 67.5,26.5 54,26.5 Z" />
+
+    <!-- Warm Orange paw print centered inside the white pin -->
+    <!-- 4 toe pads -->
+    <path
+        android:fillColor="#EA580C"
+        android:pathData="M41.5,43.5a3,3.7 -14,1,0 5.8,-1.5a3,3.7 -14,1,0 -5.8,1.5z" />
+    <path
+        android:fillColor="#EA580C"
+        android:pathData="M47.8,39.2a3.1,3.8 -5,1,0 6.2,-0.5a3.1,3.8 -5,1,0 -6.2,0.5z" />
+    <path
+        android:fillColor="#EA580C"
+        android:pathData="M54.8,39.2a3.1,3.8 5,1,0 6.2,0.5a3.1,3.8 5,1,0 -6.2,-0.5z" />
+    <path
+        android:fillColor="#EA580C"
+        android:pathData="M61.2,43.5a3,3.7 14,1,0 5.8,1.5a3,3.7 14,1,0 -5.8,-1.5z" />
+
+    <!-- Main central paw pad -->
+    <path
+        android:fillColor="#EA580C"
+        android:pathData="M54,46.8 C48.2,46.8 44,50.8 44,55.2 C44,58.6 46.8,60.6 50.2,60.2 C51.7,60 52.8,59.4 54,59.4 C55.2,59.4 56.3,60 57.8,60.2 C61.2,60.6 64,58.6 64,55.2 C64,50.8 59.8,46.8 54,46.8 Z" />
+</vector>

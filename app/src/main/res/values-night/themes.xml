@@ -1,0 +1,22 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Enforce Light Mode even when system dark mode is enabled. -->
+    <style name="Base.Theme.MeowWoofMap" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/mw_primary_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/mw_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/mw_on_background</item>
+        <item name="colorSecondary">@color/mw_accent_dark</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorSecondaryContainer">@color/mw_accent_container</item>
+        <item name="colorOnSecondaryContainer">@color/mw_feeding_text</item>
+        <item name="colorError">@color/mw_destructive</item>
+        <item name="colorOnError">@color/white</item>
+        <item name="android:colorBackground">@color/mw_background</item>
+        <item name="colorSurface">@color/mw_surface</item>
+        <item name="colorOnSurface">@color/mw_on_surface</item>
+        <item name="colorSurfaceVariant">@color/mw_surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/mw_on_surface_variant</item>
+        <item name="colorOutline">@color/mw_outline</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

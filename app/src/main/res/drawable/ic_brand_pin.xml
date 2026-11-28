@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="36dp"
+    android:height="36dp"
+    android:viewportWidth="36"
+    android:viewportHeight="36">
+    <!-- Pin head with cat & dog ears -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M10.5,11.5 L9.8,7.2 Q9.7,6.2 10.6,6.7 L14.5,8.8 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M21.5,8.8 L25.3,6.8 Q26.8,6.2 26.5,8.1 L25.6,11.8 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M18,7.5 C12.5,7.5 8.2,11.7 8.2,17 C8.2,22.5 14.1,27.4 17.3,30 C17.7,30.3 18.3,30.3 18.7,30 C21.9,27.4 27.8,22.5 27.8,17 C27.8,11.7 23.5,7.5 18,7.5 Z" />
+    <!-- Orange paw print -->
+    <path
+        android:fillColor="#EA580C"
+        android:pathData="M12.9,14.5a1.2,1.5 -14,1,0 2.3,-0.6a1.2,1.5 -14,1,0 -2.3,0.6z" />
+    <path
+        android:fillColor="#EA580C"
+        android:pathData="M15.5,12.7a1.25,1.5 -5,1,0 2.5,-0.2a1.25,1.5 -5,1,0 -2.5,0.2z" />
+    <path
+        android:fillColor="#EA580C"
+        android:pathData="M18.3,12.7a1.25,1.5 5,1,0 2.5,0.2a1.25,1.5 5,1,0 -2.5,-0.2z" />
+    <path
+        android:fillColor="#EA580C"
+        android:pathData="M20.9,14.5a1.2,1.5 14,1,0 2.3,0.6a1.2,1.5 14,1,0 -2.3,-0.6z" />
+    <path
+        android:fillColor="#EA580C"
+        android:pathData="M18,15.8 C15.6,15.8 13.9,17.4 13.9,19.2 C13.9,20.6 15,21.4 16.4,21.2 C17,21.1 17.5,20.9 18,20.9 C18.5,20.9 19,21.1 19.6,21.2 C21,21.4 22.1,20.6 22.1,19.2 C22.1,17.4 20.4,15.8 18,15.8 Z" />
+</vector>

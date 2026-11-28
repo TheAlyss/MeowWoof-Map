@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="mw_primary">#0D9488</color>
+    <color name="mw_primary_dark">#0F766E</color>
+    <color name="mw_primary_container">#CCFBF1</color>
+    <color name="mw_secondary">#14B8A6</color>
+    <color name="mw_accent">#EA580C</color>
+    <color name="mw_accent_dark">#C2410C</color>
+    <color name="mw_accent_container">#FFF7ED</color>
+    <color name="mw_background">#F0FDFA</color>
+    <color name="mw_surface">#FFFFFF</color>
+    <color name="mw_surface_variant">#E8F1F4</color>
+    <color name="mw_on_background">#134E4A</color>
+    <color name="mw_on_surface">#134E4A</color>
+    <color name="mw_on_surface_variant">#475569</color>
+    <color name="mw_outline">#99F6E4</color>
+    <color name="mw_destructive">#DC2626</color>
+    <color name="mw_destructive_container">#FEF2F2</color>
+    <color name="mw_destructive_text">#B91C1C</color>
+    <color name="mw_feeding_text">#9A3412</color>
+    <color name="mw_adoption_text">#115E59</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MeowWoof Map</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_map">Map</string>
+    <string name="nav_report">Report</string>
+    <string name="nav_about">About</string>
+
+    <!-- Toolbar Subtitles -->
+    <string name="subtitle_map">Community Stray Animal Map</string>
+    <string name="subtitle_report">Report a Stray Animal Nearby</string>
+    <string name="subtitle_about">Developers &amp; Project Info</string>
+
+    <!-- Official 3 Categories -->
+    <string name="category_needs_help">Needs Help</string>
+    <string name="category_needs_help_desc">Injured, sick, trapped, or very young animal needing urgent rescue or vet care.</string>
+    <string name="category_feeding_spot">Feeding Spot</string>
+    <string name="category_feeding_spot_desc">Location where a stray colony lives and is fed regularly so feeders can coordinate.</string>
+    <string name="category_up_for_adoption">Up for Adoption</string>
+    <string name="category_up_for_adoption_desc">Friendly, healthy animal looking for a loving home, with contact details.</string>
+
+    <!-- Map Screen -->
+    <string name="filter_all">All</string>
+    <string name="map_loading_reports">Loading reports from server…</string>
+    <string name="map_showing_count">Showing %1$d report(s)</string>
+    <string name="map_empty_reports">No reports found for this category.</string>
+    <string name="map_retry">Retry</string>
+    <string name="map_refresh_desc">Refresh map markers</string>
+    <string name="map_my_location_desc">Center on my current location</string>
+    <string name="map_quick_report_desc">Report a stray animal</string>
+    <string name="map_search_hint">Search place or report (e.g. UiTM Arau, kitten)</string>
+    <string name="map_search_desc">Search map</string>
+    <string name="map_search_clear_desc">Clear search</string>
+    <string name="map_search_no_results">No matching reports or places found for &quot;%1$s&quot;.</string>
+    <string name="map_search_moved_to_place">Showing area: %1$s</string>
+    <string name="map_search_showing_matches">Found %1$d matching report(s)</string>
+    <string name="map_location_permission_denied">Location permission denied. Showing default area; enable GPS anytime to see your location.</string>
+    <string name="map_location_unavailable">Current GPS location unavailable. Showing default area.</string>
+    <string name="info_reported_by">Reported by %1$s</string>
+    <string name="error_network_no_connection">Cannot reach server. Check your internet or make sure the PHP server is running.</string>
+    <string name="error_network_timeout">Server request timed out. Tap Retry to try again.</string>
+    <string name="error_network_server">Server returned an error (%1$d). Please try again.</string>
+    <string name="error_network_parse">Unexpected response from server.</string>
+
+    <!-- Crowdsourced Report Form -->
+    <string name="report_heading_reporter">Reporter Details</string>
+    <string name="report_hint_username">Your Name</string>
+    <string name="report_heading_category">Select Category (Required)</string>
+    <string name="report_heading_animal_type">Animal Type (Optional)</string>
+    <string name="animal_type_cat">Cat</string>
+    <string name="animal_type_dog">Dog</string>
+    <string name="animal_type_both">Cat &amp; Dog</string>
+    <string name="report_heading_description">Description</string>
+    <string name="report_hint_description_default">Describe animal type, color, condition, count, or contact</string>
+    <string name="report_helper_needs_help">Tip: Mention injury/condition, color, and exact landmark for rescuers.</string>
+    <string name="report_helper_feeding_spot">Tip: Mention number of animals, feeding times, and exact spot.</string>
+    <string name="report_helper_adoption">Tip: Mention age, health/vaccine status, and include a phone/WhatsApp contact.</string>
+    <string name="report_heading_location">Current Location (Automatic GPS)</string>
+    <string name="report_gps_locating">Detecting current GPS location…</string>
+    <string name="report_gps_ready">GPS coordinates captured automatically</string>
+    <string name="report_gps_permission_needed">Location permission is required to capture GPS coordinates automatically.</string>
+    <string name="report_gps_unavailable">Unable to get GPS fix. Ensure Location is turned on and tap Refresh GPS.</string>
+    <string name="report_btn_refresh_gps">Refresh GPS</string>
+    <string name="report_heading_device">Device Info (Sent Automatically)</string>
+    <string name="report_btn_submit">Submit Report</string>
+    <string name="report_btn_submitting">Submitting…</string>
+
+    <!-- Report Validation & Feedback -->
+    <string name="error_username_required">Please enter your name (at least 2 characters).</string>
+    <string name="error_category_required">Please select one of the 3 report categories.</string>
+    <string name="error_description_required">Please enter a description (at least 5 characters).</string>
+    <string name="error_gps_required">Waiting for valid GPS coordinates. Tap Refresh GPS and try again.</string>
+    <string name="report_submit_success">Report submitted! Showing new marker on the map.</string>
+
+    <!-- About Page -->
+    <string name="about_tagline">Community Stray Animal Map</string>
+    <string name="about_mission">Helping rescuers, feeders, and adopters across neighborhoods, campuses, and night markets locate stray cats and dogs on one shared live map.</string>
+    <string name="about_version">Version 1.0 • ICT602 Group Project</string>
+
+    <string name="about_course_details_title">Course &amp; Group Details</string>
+    <string name="about_course_label">Course</string>
+    <string name="about_course_value">ICT602 — Mobile Technology</string>
+    <string name="about_programme_label">Programme Code</string>
+    <string name="about_programme_value">CS240 / CDCS240 (Update Programme Code)</string>
+    <string name="about_group_label">Group</string>
+    <string name="about_group_value">Group [Update Group / Class]</string>
+    <string name="about_campus_label">Campus</string>
+    <string name="about_campus_value">UiTM Cawangan Perlis, Arau</string>
+
+    <string name="about_team_title">Development Team (5 Members)</string>
+    <string name="member_1_name">Member 1 Name (Update in strings.xml)</string>
+    <string name="member_1_id">Student ID: 2026000001</string>
+    <string name="member_1_role">Role: Mobile UI, Location &amp; Reporting Form</string>
+
+    <string name="member_2_name">Member 2 Name (Update in strings.xml)</string>
+    <string name="member_2_id">Student ID: 2026000002</string>
+    <string name="member_2_role">Role: Google Maps &amp; Dynamic Markers</string>
+
+    <string name="member_3_name">Member 3 Name (Update in strings.xml)</string>
+    <string name="member_3_id">Student ID: 2026000003</string>
+    <string name="member_3_role">Role: PHP + MySQL Web Server &amp; Hosting</string>
+
+    <string name="member_4_name">Member 4 Name (Update in strings.xml)</string>
+    <string name="member_4_id">Student ID: 2026000004</string>
+    <string name="member_4_role">Role: Written Report, README &amp; Screenshots</string>
+
+    <string name="member_5_name">Member 5 Name (Update in strings.xml)</string>
+    <string name="member_5_id">Student ID: 2026000005</string>
+    <string name="member_5_role">Role: Video Presentation, QA &amp; About Page</string>
+
+    <string name="about_website_title">Application Website &amp; Repository</string>
+    <string name="about_website_subtitle">Tap below to view the source code, database schema, and documentation on GitHub.</string>
+    <string name="about_github_url">https://github.com/TheAlyss/MeowWoof-Map</string>
+    <string name="about_github_cta">Open Project GitHub Repository</string>
+    <string name="about_copyright">© 2026 MeowWoof Map Team (UiTM Cawangan Perlis). All rights reserved.</string>
+    <string name="error_no_browser">No web browser app found to open the link.</string>
+</resources>
