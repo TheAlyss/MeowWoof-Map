@@ -168,7 +168,7 @@ Accepts `application/json` (or standard form POST) and returns `201 Created` wit
 | 2 | *(Member 2 Name)* | *(Student ID)* | *(Programme Code)* | Google Maps, GPS, Dynamic Markers & Search |
 | 3 | *(Member 3 Name)* | *(Student ID)* | *(Programme Code)* | Crowdsourced Reporting Form, Validation & Volley POST |
 | 4 | *(Member 4 Name)* | *(Student ID)* | *(Programme Code)* | PHP + MySQL Web Server, JSON API & Online Hosting |
-| 5 | *(Member 5 Name)* | *(Student ID)* | *(Programme Code)* | About Page, Written Report, GitHub QA & Video Editing |
+| 5 | AIMAR RIFQI BIN AHMAD TAMIZI | 2024800994 | CDCS2405A | About Page, Written Report, GitHub QA & Video Editing |
 
 ---
 
