@@ -162,13 +162,13 @@ Accepts `application/json` (or standard form POST) and returns `201 Created` wit
 
 *(Each member should update their own row below and in `app/src/main/res/values/strings.xml` via their own GitHub commit.)*
 
-| # | Name                               | Student Number | Programme Code     | Primary Role |
-| :-: |:-----------------------------------|:---------------|:-------------------| :--- |
-| 1 | *(Member 1 Name)*                  | *(Student ID)* | *(Programme Code)* | Mobile UI, Theme, Launcher Icon & Navigation |
-| 2 | ARMAN SYAZWI ADLI BIN AHMAD FADZLI | 2025238332     | CS240              | Google Maps, GPS, Dynamic Markers & Search |
-| 3 | *(Member 3 Name)*                  | *(Student ID)* | *(Programme Code)* | Crowdsourced Reporting Form, Validation & Volley POST |
-| 4 | *(Member 4 Name)*                  | *(Student ID)* | *(Programme Code)* | PHP + MySQL Web Server, JSON API & Online Hosting |
-| 5 | *(Member 5 Name)*                  | *(Student ID)* | *(Programme Code)* | About Page, Written Report, GitHub QA & Video Editing |
+| # | Name                               | Student Number | Programme Code | Primary Role |
+| :-: |:-----------------------------------|:---------------|:---------------| :--- |
+| 1 | MUHAMAD AIMAN BIN ZULMAHJEDI       | 2024669362     | CDCS240        | Mobile UI, Theme, Launcher Icon & Navigation |
+| 2 | ARMAN SYAZWI ADLI BIN AHMAD FADZLI | 2025238332     | CS240          | Google Maps, GPS, Dynamic Markers & Search |
+| 3 | X                                  | X              | X              | Crowdsourced Reporting Form, Validation & Volley POST |
+| 4 | X                                  | X              | X              | PHP + MySQL Web Server, JSON API & Online Hosting |
+| 5 | AIMAR RIFQI BIN AHMAD TAMIZI      | 2024800994     | CDCS240        | About Page, Written Report, GitHub QA & Video Editing |
 
 ---
 
