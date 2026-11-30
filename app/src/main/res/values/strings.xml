@@ -82,27 +82,27 @@
     <string name="about_course_label">Course</string>
     <string name="about_course_value">ICT602 — Mobile Technology</string>
     <string name="about_programme_label">Programme Code</string>
-    <string name="about_programme_value">CS240 / CDCS240 (Update Programme Code)</string>
+    <string name="about_programme_value">CS240 / CDCS240</string>
     <string name="about_group_label">Group</string>
-    <string name="about_group_value">Group [Update Group / Class]</string>
+    <string name="about_group_value">Group CDCS2405A</string>
     <string name="about_campus_label">Campus</string>
     <string name="about_campus_value">UiTM Cawangan Perlis, Arau</string>
 
     <string name="about_team_title">Development Team (5 Members)</string>
-    <string name="member_1_name">Member 1 Name (Update in strings.xml)</string>
-    <string name="member_1_id">Student ID: 2026000001</string>
+    <string name="member_1_name">MUHAMAD AIMAN BIN ZULMAHJEDI</string>
+    <string name="member_1_id">Student ID: 2024669362</string>
     <string name="member_1_role">Role: Mobile UI, Location &amp; Reporting Form</string>
 
-    <string name="member_2_name">Member 2 Name (Update in strings.xml)</string>
-    <string name="member_2_id">Student ID: 2026000002</string>
+    <string name="member_2_name">ARMAN SYAZWI ADLI BIN AHMAD FADZLI</string>
+    <string name="member_2_id">Student ID: 2025238332</string>
     <string name="member_2_role">Role: Google Maps &amp; Dynamic Markers</string>
 
-    <string name="member_3_name">Member 3 Name (Update in strings.xml)</string>
-    <string name="member_3_id">Student ID: 2026000003</string>
+    <string name="member_3_name">x</string>
+    <string name="member_3_id">Student ID: x</string>
     <string name="member_3_role">Role: PHP + MySQL Web Server &amp; Hosting</string>
 
-    <string name="member_4_name">Member 4 Name (Update in strings.xml)</string>
-    <string name="member_4_id">Student ID: 2026000004</string>
+    <string name="member_4_name">x</string>
+    <string name="member_4_id">Student ID: x</string>
     <string name="member_4_role">Role: Written Report, README &amp; Screenshots</string>
 
     <string name="member_5_name">AIMAR RIFQI BIN AHMAD TAMIZI</string>
@@ -115,4 +115,6 @@
     <string name="about_github_cta">Open Project GitHub Repository</string>
     <string name="about_copyright">© 2026 MeowWoof Map Team (UiTM Cawangan Perlis). All rights reserved.</string>
     <string name="error_no_browser">No web browser app found to open the link.</string>
+    <string name="map_fit_markers_desc">Fit all displayed markers</string>
+    <string name="map_fit_markers_empty">No animal reports to display.</string>
 </resources>

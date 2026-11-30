@@ -245,6 +245,18 @@
             app:tint="@color/mw_primary_dark" />
 
         <com.google.android.material.floatingactionbutton.FloatingActionButton
+            android:id="@+id/fab_fit_markers"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:contentDescription="@string/map_fit_markers_desc"
+            app:backgroundTint="@color/mw_primary_dark"
+            app:fabSize="mini"
+            app:srcCompat="@drawable/ic_fit_markers"
+            app:tint="@color/white" />
+
+
+        <com.google.android.material.floatingactionbutton.FloatingActionButton
             android:id="@+id/fab_refresh"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"

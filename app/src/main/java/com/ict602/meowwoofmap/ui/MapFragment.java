@@ -38,6 +38,7 @@ import com.google.android.gms.maps.GoogleMap;
 import com.google.android.gms.maps.OnMapReadyCallback;
 import com.google.android.gms.maps.SupportMapFragment;
 import com.google.android.gms.maps.model.LatLng;
+import com.google.android.gms.maps.model.LatLngBounds;
 import com.google.android.gms.maps.model.Marker;
 import com.google.android.gms.maps.model.MarkerOptions;
 import com.google.android.gms.tasks.CancellationTokenSource;
@@ -90,6 +91,7 @@ public class MapFragment extends Fragment implements OnMapReadyCallback {
     private TextView tvMapError;
 
     private final List<AnimalReport> allReports = new ArrayList<>();
+    private final List<LatLng> displayedMarkerPositions = new ArrayList<>();
     private String activeCategoryFilter = FILTER_ALL;
     private String activeSearchQuery = "";
 
@@ -162,6 +164,7 @@ public class MapFragment extends Fragment implements OnMapReadyCallback {
         MaterialButton retryButton = view.findViewById(R.id.btn_map_retry);
         FloatingActionButton fabMyLocation = view.findViewById(R.id.fab_my_location);
         FloatingActionButton fabRefresh = view.findViewById(R.id.fab_refresh);
+        FloatingActionButton fabFitMarkers = view.findViewById(R.id.fab_fit_markers);
         FloatingActionButton fabReport = view.findViewById(R.id.fab_report);
         ChipGroup chipGroupFilter = view.findViewById(R.id.chip_group_filter);
 
@@ -206,6 +209,7 @@ public class MapFragment extends Fragment implements OnMapReadyCallback {
 
         retryButton.setOnClickListener(v -> loadReportsFromServer());
         fabRefresh.setOnClickListener(v -> loadReportsFromServer());
+        fabFitMarkers.setOnClickListener(v -> fitAllMarkers());
         fabMyLocation.setOnClickListener(v -> handleMyLocationClick());
         fabReport.setOnClickListener(v -> {
             if (getActivity() instanceof MainActivity) {
@@ -337,6 +341,7 @@ public class MapFragment extends Fragment implements OnMapReadyCallback {
         }
 
         googleMap.clear();
+        displayedMarkerPositions.clear();
         int visibleCount = 0;
         Marker focusTarget = null;
         Marker firstVisibleMarker = null;
@@ -358,13 +363,14 @@ public class MapFragment extends Fragment implements OnMapReadyCallback {
                     .snippet(report.getDescription())
                     .icon(MarkerIconHelper.getMarkerIcon(requireContext(), report.getCategory()));
 
-            Marker marker = googleMap.addMarker(options);
-            if (marker != null) {
-                marker.setTag(report);
-                visibleCount++;
-                if (firstVisibleMarker == null) {
-                    firstVisibleMarker = marker;
-                }
+                Marker marker = googleMap.addMarker(options);
+                if (marker != null) {
+                    marker.setTag(report);
+                    displayedMarkerPositions.add(marker.getPosition());
+                    visibleCount++;
+                    if (firstVisibleMarker == null) {
+                        firstVisibleMarker = marker;
+                    }
 
                 if (pendingFocusReportId > 0 && report.getId() == pendingFocusReportId) {
                     focusTarget = marker;
@@ -402,6 +408,60 @@ public class MapFragment extends Fragment implements OnMapReadyCallback {
         } else {
             tvMapStatus.setText(getString(R.string.map_showing_count, visibleCount));
         }
+    }
+
+    /**
+     * Adjusts the map camera to display all currently filtered markers.
+     */
+    private void fitAllMarkers() {
+        if (googleMap == null || !isAdded() || getView() == null) {
+            return;
+        }
+
+        if (displayedMarkerPositions.isEmpty()) {
+            Toast.makeText(
+                    requireContext(),
+                    R.string.map_fit_markers_empty,
+                    Toast.LENGTH_SHORT
+            ).show();
+            return;
+        }
+
+        LatLngBounds.Builder builder = new LatLngBounds.Builder();
+
+        for (LatLng position : displayedMarkerPositions) {
+            builder.include(position);
+        }
+
+        LatLngBounds bounds = builder.build();
+
+        // Handle a single marker or markers at identical coordinates.
+        if (bounds.southwest.equals(bounds.northeast)) {
+            googleMap.animateCamera(
+                    CameraUpdateFactory.newLatLngZoom(
+                            bounds.southwest,
+                            FOCUS_ZOOM
+                    )
+            );
+            return;
+        }
+
+        // Ensure the map layout is ready before fitting the camera.
+        View mapView = getView().findViewById(R.id.map_view);
+
+        if (mapView == null || !mapView.isLaidOut()
+                || mapView.getWidth() == 0
+                || mapView.getHeight() == 0) {
+            return;
+        }
+
+        int padding = Math.round(
+                32 * getResources().getDisplayMetrics().density
+        );
+
+        googleMap.animateCamera(
+                CameraUpdateFactory.newLatLngBounds(bounds, padding)
+        );
     }
 
     private boolean matchesSearch(@NonNull AnimalReport report, @NonNull String queryLower) {
@@ -612,6 +672,7 @@ public class MapFragment extends Fragment implements OnMapReadyCallback {
             searchGeocodeExecutor = null;
         }
         googleMap = null;
+        displayedMarkerPositions.clear();
     }
 
     /**
