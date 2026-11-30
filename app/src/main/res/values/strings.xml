@@ -82,9 +82,9 @@
     <string name="about_course_label">Course</string>
     <string name="about_course_value">ICT602 — Mobile Technology</string>
     <string name="about_programme_label">Programme Code</string>
-    <string name="about_programme_value">CS240 / CDCS240 (Update Programme Code)</string>
+    <string name="about_programme_value">CS240 / CDCS240</string>
     <string name="about_group_label">Group</string>
-    <string name="about_group_value">Group [Update Group / Class]</string>
+    <string name="about_group_value">Group CDCS240</string>
     <string name="about_campus_label">Campus</string>
     <string name="about_campus_value">UiTM Cawangan Perlis, Arau</string>
 
@@ -97,16 +97,16 @@
     <string name="member_2_id">Student ID: 2025238332</string>
     <string name="member_2_role">Role: Google Maps &amp; Dynamic Markers</string>
 
-    <string name="member_3_name">MUHAMMAD AMMAR BIN SAIFUDDIN</string>
-    <string name="member_3_id">Student ID: 2024694484</string>
+    <string name="member_3_name">x</string>
+    <string name="member_3_id">Student ID: x</string>
     <string name="member_3_role">Role: PHP + MySQL Web Server &amp; Hosting</string>
 
-    <string name="member_4_name">MUHAMMAD DANIAL HAZIQ BIN HERMANSYAH</string>
-    <string name="member_4_id">Student ID: 2024208838</string>
+    <string name="member_4_name">x</string>
+    <string name="member_4_id">Student ID: x</string>
     <string name="member_4_role">Role: Written Report, README &amp; Screenshots</string>
 
-    <string name="member_5_name">Member 5 Name (Update in strings.xml)</string>
-    <string name="member_5_id">Student ID: 2026000005</string>
+    <string name="member_5_name">AIMAR RIFQI BIN AHMAD TARMIZI</string>
+    <string name="member_5_id">Student ID: 2024800994</string>
     <string name="member_5_role">Role: Video Presentation, QA &amp; About Page</string>
 
     <string name="about_website_title">Application Website &amp; Repository</string>
@@ -115,4 +115,6 @@
     <string name="about_github_cta">Open Project GitHub Repository</string>
     <string name="about_copyright">© 2026 MeowWoof Map Team (UiTM Cawangan Perlis). All rights reserved.</string>
     <string name="error_no_browser">No web browser app found to open the link.</string>
+    <string name="map_fit_markers_desc">Fit all displayed markers</string>
+    <string name="map_fit_markers_empty">No animal reports to display.</string>
 </resources>
