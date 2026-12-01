@@ -165,9 +165,9 @@ Accepts `application/json` (or standard form POST) and returns `201 Created` wit
 | # | Name                               | Student Number | Programme Code | Primary Role |
 | :-: |:-----------------------------------|:---------------|:---------------| :---------------------------------------------------- |
 | 1 | MUHAMAD AIMAN BIN ZULMAHJEDI         | 2024669362     | CDCS240        | Mobile UI, Theme, Launcher Icon & Navigation          |
-| 2 | ARMAN SYAZWI ADLI BIN AHMAD FADZLI   | 2025238332     | CS240          | Google Maps, GPS, Dynamic Markers & Search            |
-| 3 | MUHAMMAD DANIAL HAZIQ BIN HERMANSYAH | 2024208838     | CDCS240        | Crowdsourced Reporting Form, Validation & Volley POST |
-| 4 | MUHAMMAD AMMAR BIN SAIFUDDIN         | 2024694484     | CDCS240        | PHP + MySQL Web Server, JSON API & Online Hosting     |
+| 2 | ARMAN SYAZWI ADLI BIN AHMAD FADZLI   | 2025238332     | CS240          | Google Maps, GPS, Dynamic Markers & Search    |
+| 3 | MUHAMMAD AMMAR BIN SAIFUDDIN | 2024694484      | CDCS240        | Crowdsourced Reporting Form, Validation & Volley POST |
+| 4 | MUHAMMAD DANIAL HAZIQ BIN HERMANSYAH         | 2024208838     | CDCS240        | PHP + MySQL Web Server, JSON API & Online Hosting     |
 | 5 | AIMAR RIFQI BIN AHMAD TAMIZI         | 2024800994     | CDCS240        | About Page, Written Report, GitHub QA & Video Editing |
 
 ---
