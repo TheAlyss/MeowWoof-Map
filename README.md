@@ -8,7 +8,7 @@ An Android (Java + XML) mobile application paired with a custom PHP + MySQL web 
 ## Key Features
 
 ### Android Application (`app/`)
-- **Live Google Map & Current Location:** Displays the user's real-time GPS position (`FusedLocationProviderClient`), dynamic markers downloaded from the PHP JSON API via **Volley** (no hardcoded markers), and quick **My Location**, **Refresh**, and **Report** controls.
+- **Live Google Map & Current Location:** Displays the user's real-time GPS position (`FusedLocationProviderClient`), dynamic markers downloaded from the PHP JSON API via **Volley** (no hardcoded markers), and quick **My Location**, **Fit All Markers**, **Refresh**, and **Report** controls.
 - **3 Distinct Category Markers + Custom Info Window:**
   - **Needs Help** (Urgent Red `#DC2626` + Alert icon): injured, sick, trapped, or very young animal needing urgent rescue/vet care.
   - **Feeding Spot** (Warm Orange `#EA580C` + Bowl icon): colony feeding location for community feeders.
@@ -158,26 +158,18 @@ Accepts `application/json` (or standard form POST) and returns `201 Created` wit
 
 ---
 
-## Group Members & Roles (ICT602)
+## Group Members & Roles (ICT602 — Group CDCS2405A)
 
-*(Each member should update their own row below and in `app/src/main/res/values/strings.xml` via their own GitHub commit.)*
-
-| # | Name                               | Student Number | Programme Code | Primary Role |
-| :-: |:-----------------------------------|:---------------|:---------------| :---------------------------------------------------- |
-| 1 | MUHAMAD AIMAN BIN ZULMAHJEDI         | 2024669362     | CDCS240        | Mobile UI, Theme, Launcher Icon & Navigation          |
-| 2 | ARMAN SYAZWI ADLI BIN AHMAD FADZLI   | 2025238332     | CS240          | Google Maps, GPS, Dynamic Markers & Search    |
-| 3 | MUHAMMAD AMMAR BIN SAIFUDDIN | 2024694484      | CDCS240        | Crowdsourced Reporting Form, Validation & Volley POST |
-| 4 | MUHAMMAD DANIAL HAZIQ BIN HERMANSYAH         | 2024208838     | CDCS240        | PHP + MySQL Web Server, JSON API & Online Hosting     |
-| 5 | AIMAR RIFQI BIN AHMAD TAMIZI         | 2024800994     | CDCS240        | About Page, Written Report, GitHub QA & Video Editing |
-
----
-
-## Screenshots
-
-*(Add screenshots of the Map screen, Custom Info Window, Report form, About page, and Web Dashboard in `screenshots/` and link them here.)*
+| # | Name | Student Number | Programme Code | Primary Role |
+| :-: | :--- | :--- | :--- | :--- |
+| 1 | MUHAMAD AIMAN BIN ZULMAHJEDI | 2024669362 | CDCS240 | Mobile UI, Theme, Launcher Icon & Navigation |
+| 2 | ARMAN SYAZWI ADLI BIN AHMAD FADZLI | 2025238332 | CS240 | Google Maps, GPS, Dynamic Markers, Fit All Markers & Search |
+| 3 | MUHAMMAD AMMAR BIN SAIFUDDIN | 2024694484 | CDCS240 | Crowdsourced Reporting Form, Validation & Volley POST |
+| 4 | MUHAMMAD DANIAL HAZIQ BIN HERMANSYAH | 2024208838 | CDCS240 | PHP + MySQL Web Server, JSON API & Hosting |
+| 5 | AIMAR RIFQI BIN AHMAD TAMIZI | 2024800994 | CDCS240 | About Page, Written Report, GitHub QA & Video |
 
 ---
 
 ## License / Copyright
 
-© 2026 MeowWoof Map Team (UiTM Cawangan Perlis). Created for academic submission under **ICT602 Mobile Technology**.
+© 2026 MeowWoof Map Team. Created for academic submission under **ICT602 Mobile Technology**.

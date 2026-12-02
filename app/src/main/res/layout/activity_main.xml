@@ -16,6 +16,7 @@
         android:minHeight="?attr/actionBarSize"
         android:background="@color/mw_primary_dark"
         android:elevation="4dp"
+        app:menu="@menu/top_app_bar_menu"
         app:title="@string/app_name"
         app:titleTextColor="@color/white"
         app:subtitle="@string/subtitle_map"

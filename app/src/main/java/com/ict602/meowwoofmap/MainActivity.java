@@ -1,6 +1,7 @@
 package com.ict602.meowwoofmap;
 
 import android.os.Bundle;
+import android.view.MenuItem;
 import android.view.View;
 
 import androidx.annotation.IdRes;
@@ -70,6 +71,17 @@ public class MainActivity extends AppCompatActivity {
             return insets;
         });
 
+        topAppBar.setOnMenuItemClickListener(item -> {
+            if (item.getItemId() == R.id.action_refresh_map) {
+                Fragment current = getSupportFragmentManager().findFragmentById(R.id.fragment_container);
+                if (current instanceof MapFragment) {
+                    ((MapFragment) current).refreshReports();
+                }
+                return true;
+            }
+            return false;
+        });
+
         bottomNavigation.setOnItemSelectedListener(item -> {
             int itemId = item.getItemId();
             if (itemId == R.id.nav_map) {
@@ -81,13 +93,13 @@ public class MainActivity extends AppCompatActivity {
                 pendingFocusReportId = -1;
                 pendingFocusLat = Double.NaN;
                 pendingFocusLng = Double.NaN;
-                showFragment(mapFragment, R.string.subtitle_map);
+                showFragment(mapFragment, R.string.subtitle_map, true);
                 return true;
             } else if (itemId == R.id.nav_report) {
-                showFragment(new ReportFragment(), R.string.subtitle_report);
+                showFragment(new ReportFragment(), R.string.subtitle_report, false);
                 return true;
             } else if (itemId == R.id.nav_about) {
-                showFragment(new AboutFragment(), R.string.subtitle_about);
+                showFragment(new AboutFragment(), R.string.subtitle_about, false);
                 return true;
             }
             return false;
@@ -96,7 +108,7 @@ public class MainActivity extends AppCompatActivity {
         if (savedInstanceState == null) {
             bottomNavigation.setSelectedItemId(R.id.nav_map);
         } else {
-            updateToolbarSubtitle(bottomNavigation.getSelectedItemId());
+            updateToolbarForTab(bottomNavigation.getSelectedItemId());
         }
     }
 
@@ -125,21 +137,32 @@ public class MainActivity extends AppCompatActivity {
         switchToTab(R.id.nav_map);
     }
 
-    private void showFragment(@NonNull Fragment fragment, @StringRes int subtitleRes) {
+    private void showFragment(@NonNull Fragment fragment, @StringRes int subtitleRes, boolean showRefresh) {
         topAppBar.setSubtitle(subtitleRes);
+        setRefreshActionVisible(showRefresh);
         getSupportFragmentManager()
                 .beginTransaction()
                 .replace(R.id.fragment_container, fragment)
                 .commit();
     }
 
-    private void updateToolbarSubtitle(@IdRes int selectedId) {
+    private void updateToolbarForTab(@IdRes int selectedId) {
         if (selectedId == R.id.nav_report) {
             topAppBar.setSubtitle(R.string.subtitle_report);
+            setRefreshActionVisible(false);
         } else if (selectedId == R.id.nav_about) {
             topAppBar.setSubtitle(R.string.subtitle_about);
+            setRefreshActionVisible(false);
         } else {
             topAppBar.setSubtitle(R.string.subtitle_map);
+            setRefreshActionVisible(true);
+        }
+    }
+
+    private void setRefreshActionVisible(boolean visible) {
+        MenuItem refreshItem = topAppBar.getMenu().findItem(R.id.action_refresh_map);
+        if (refreshItem != null) {
+            refreshItem.setVisible(visible);
         }
     }
 }
