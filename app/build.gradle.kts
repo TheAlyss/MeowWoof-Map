@@ -10,7 +10,7 @@ if (localPropertiesFile.exists()) {
     localPropertiesFile.inputStream().use { localProperties.load(it) }
 }
 val mapsApiKey: String = localProperties.getProperty("MAPS_API_KEY", "")
-val apiBaseUrl: String = localProperties.getProperty("API_BASE_URL", "http://10.0.2.2:8000/")
+val apiBaseUrl: String = localProperties.getProperty("API_BASE_URL", "https://meowwoofmap.alwaysdata.net/")
 
 android {
     namespace = "com.ict602.meowwoofmap"
