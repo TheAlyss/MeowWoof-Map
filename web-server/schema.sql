@@ -38,49 +38,49 @@ INSERT INTO reports (
   'Aina Sofea',
   '2026-12-01 09:15:00',
   'Samsung SM-A546E (Android 14) | MeowWoofMap/1.0',
-  'Pasar Malam Arau, Perlis',
-  6.4309000,
-  100.2712000,
+  'Stesen KTM Arau, Perlis',
+  6.4319760,
+  100.2683143,
   'Needs Help',
-  '[Cat] Young ginger kitten with an injured front paw hiding near the market entrance. Needs urgent vet attention.'
+  '[Cat] Young ginger kitten with an injured front paw hiding near the station entrance walkway. Needs urgent vet attention.'
 ),
 (
   'Hakim Daniel',
   '2026-12-01 11:30:00',
   'Xiaomi 23049PCD8G (Android 14) | MeowWoofMap/1.0',
-  'Main Gate, UiTM Cawangan Perlis, Arau',
-  6.4485000,
-  100.2788000,
+  'Stadium Mini UiTM Arau, Perlis',
+  6.4521747,
+  100.2762364,
   'Needs Help',
-  '[Dog] Limping brown stray dog resting beside the roadside drain near the main campus gate. Appears dehydrated.'
+  '[Dog] Limping brown stray dog resting beside the roadside drain near Stadium Mini UiTM Arau. Appears dehydrated.'
 ),
 (
   'Nurul Huda',
   '2026-12-01 14:20:00',
   'OPPO CPH2565 (Android 14) | MeowWoofMap/1.0',
-  'Kompleks Star Cafeteria, UiTM Arau',
-  6.4472000,
-  100.2797000,
+  'Kompleks STAR, UiTM Arau, Perlis',
+  6.4523716,
+  100.2791086,
   'Feeding Spot',
-  '[Cat] Colony of 5 friendly campus cats near the back walkway. Fed daily around 6:00 PM; clean water bowl available.'
+  '[Cat] Colony of 5 friendly campus cats near the back walkway of Kompleks STAR. Fed daily around 6:00 PM; clean water bowl available.'
 ),
 (
   'Faris Iskandar',
   '2026-12-01 17:05:00',
   'vivo V2312 (Android 14) | MeowWoofMap/1.0',
-  'Kolej Cempaka, UiTM Arau, Perlis',
-  6.4459000,
-  100.2814000,
+  'Anjung Siswa, UiTM Arau, Perlis',
+  6.4488525,
+  100.2802421,
   'Feeding Spot',
-  '[Cat] Regular evening feeding corner behind Kolej Cempaka block for 4 adult strays. Please leave kibble in the shaded shelter.'
+  '[Cat] Regular evening feeding corner beside Anjung Siswa for 4 adult campus cats. Please leave kibble in the shaded shelter.'
 ),
 (
   'Siti Mariam',
   '2026-12-01 19:40:00',
   'Google Pixel 7 (Android 15) | MeowWoofMap/1.0',
   'C-Mart Arau, Perlis',
-  6.4326000,
-  100.2749000,
+  6.4283350,
+  100.2733751,
   'Up for Adoption',
   '[Cat] Healthy 4-month-old calico kitten, litter-trained and first vaccine completed. Contact 012-3456789 (Mariam) to adopt.'
 );

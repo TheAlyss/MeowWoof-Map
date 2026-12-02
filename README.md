@@ -94,11 +94,11 @@ Returns reports ordered newest-first. Optional filters: `?category=Needs%20Help`
       "username": "Aina Sofea",
       "reported_at": "2026-12-01 09:15:00",
       "user_agent": "Samsung SM-A546E (Android 14) | MeowWoofMap/1.0",
-      "location_name": "Pasar Malam Arau, Perlis",
-      "latitude": 6.4309,
-      "longitude": 100.2712,
+      "location_name": "Stesen KTM Arau, Perlis",
+      "latitude": 6.431976,
+      "longitude": 100.2683143,
       "category": "Needs Help",
-      "description": "[Cat] Young ginger kitten with an injured front paw hiding near the market entrance. Needs urgent vet attention."
+      "description": "[Cat] Young ginger kitten with an injured front paw hiding near the station entrance walkway. Needs urgent vet attention."
     }
   ]
 }
@@ -112,9 +112,9 @@ Accepts `application/json` (or form POST) and returns `201 Created` with the sto
   "username": "Aiman",
   "category": "Feeding Spot",
   "description": "[Cat] Friendly colony behind hostel fed every evening.",
-  "latitude": 6.4472,
-  "longitude": 100.2797,
-  "location_name": "Kompleks Star Cafeteria, UiTM Arau",
+  "latitude": 6.4523716,
+  "longitude": 100.2791086,
+  "location_name": "Kompleks STAR, UiTM Arau, Perlis",
   "user_agent": "Google Pixel 7 (Android 15) | MeowWoofMap/1.0"
 }
 ```
