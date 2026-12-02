@@ -103,9 +103,10 @@
                     android:checked="true"
                     android:text="@string/filter_all"
                     android:textColor="@color/mw_on_surface"
-                    app:chipBackgroundColor="@color/mw_surface"
+                    app:checkedIconTint="@color/mw_primary_dark"
+                    app:chipBackgroundColor="@color/chip_bg_all"
                     app:chipStrokeColor="@color/mw_primary"
-                    app:chipStrokeWidth="1dp" />
+                    app:chipStrokeWidth="1.5dp" />
 
                 <com.google.android.material.chip.Chip
                     android:id="@+id/chip_filter_needs_help"
@@ -114,12 +115,14 @@
                     android:layout_height="wrap_content"
                     android:text="@string/category_needs_help"
                     android:textColor="@color/mw_destructive_text"
-                    app:chipBackgroundColor="@color/mw_surface"
+                    app:checkedIconTint="@color/mw_destructive"
+                    app:checkedIconVisible="true"
+                    app:chipBackgroundColor="@color/chip_bg_needs_help"
                     app:chipIcon="@drawable/ic_cat_needs_help"
                     app:chipIconTint="@color/mw_destructive"
                     app:chipIconVisible="true"
                     app:chipStrokeColor="@color/mw_destructive"
-                    app:chipStrokeWidth="1dp" />
+                    app:chipStrokeWidth="1.5dp" />
 
                 <com.google.android.material.chip.Chip
                     android:id="@+id/chip_filter_feeding"
@@ -128,12 +131,14 @@
                     android:layout_height="wrap_content"
                     android:text="@string/category_feeding_spot"
                     android:textColor="@color/mw_feeding_text"
-                    app:chipBackgroundColor="@color/mw_surface"
+                    app:checkedIconTint="@color/mw_accent_dark"
+                    app:checkedIconVisible="true"
+                    app:chipBackgroundColor="@color/chip_bg_feeding"
                     app:chipIcon="@drawable/ic_cat_feeding"
                     app:chipIconTint="@color/mw_accent_dark"
                     app:chipIconVisible="true"
                     app:chipStrokeColor="@color/mw_accent"
-                    app:chipStrokeWidth="1dp" />
+                    app:chipStrokeWidth="1.5dp" />
 
                 <com.google.android.material.chip.Chip
                     android:id="@+id/chip_filter_adoption"
@@ -142,12 +147,14 @@
                     android:layout_height="wrap_content"
                     android:text="@string/category_up_for_adoption"
                     android:textColor="@color/mw_adoption_text"
-                    app:chipBackgroundColor="@color/mw_surface"
+                    app:checkedIconTint="@color/mw_primary_dark"
+                    app:checkedIconVisible="true"
+                    app:chipBackgroundColor="@color/chip_bg_adoption"
                     app:chipIcon="@drawable/ic_cat_adoption"
                     app:chipIconTint="@color/mw_primary_dark"
                     app:chipIconVisible="true"
                     app:chipStrokeColor="@color/mw_primary"
-                    app:chipStrokeWidth="1dp" />
+                    app:chipStrokeWidth="1.5dp" />
             </com.google.android.material.chip.ChipGroup>
         </HorizontalScrollView>
 
@@ -186,10 +193,11 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="8dp"
+            android:elevation="8dp"
             android:visibility="gone"
             app:cardBackgroundColor="@color/mw_destructive_container"
             app:cardCornerRadius="12dp"
-            app:cardElevation="3dp"
+            app:cardElevation="8dp"
             app:strokeColor="@color/mw_destructive"
             app:strokeWidth="1dp">
 
@@ -212,24 +220,29 @@
 
                 <com.google.android.material.button.MaterialButton
                     android:id="@+id/btn_map_retry"
-                    style="@style/Widget.Material3.Button.TextButton"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:minHeight="48dp"
+                    android:layout_marginStart="10dp"
+                    android:minWidth="0dp"
+                    android:minHeight="44dp"
+                    android:paddingHorizontal="14dp"
                     android:text="@string/map_retry"
-                    android:textColor="@color/mw_destructive_text"
-                    android:textStyle="bold" />
+                    android:textColor="@color/white"
+                    android:textSize="13sp"
+                    android:textStyle="bold"
+                    app:backgroundTint="@color/mw_destructive"
+                    app:cornerRadius="10dp" />
             </LinearLayout>
         </com.google.android.material.card.MaterialCardView>
     </LinearLayout>
 
-    <!-- Bottom-Right Action FABs (48dp+ touch targets) -->
+    <!-- Bottom-Right Action FABs (compact & balanced; Refresh is in Top App Bar) -->
     <LinearLayout
         android:id="@+id/layout_map_fabs"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_gravity="bottom|end"
-        android:layout_margin="16dp"
+        android:layout_margin="12dp"
         android:gravity="end"
         android:orientation="vertical">
 
@@ -237,10 +250,11 @@
             android:id="@+id/fab_my_location"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:layout_marginBottom="12dp"
+            android:layout_marginBottom="8dp"
             android:contentDescription="@string/map_my_location_desc"
             app:backgroundTint="@color/mw_surface"
-            app:fabSize="mini"
+            app:fabCustomSize="44dp"
+            app:maxImageSize="20dp"
             app:srcCompat="@drawable/ic_my_location"
             app:tint="@color/mw_primary_dark" />
 
@@ -248,24 +262,13 @@
             android:id="@+id/fab_fit_markers"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:layout_marginBottom="12dp"
+            android:layout_marginBottom="10dp"
             android:contentDescription="@string/map_fit_markers_desc"
-            app:backgroundTint="@color/mw_primary_dark"
-            app:fabSize="mini"
+            app:backgroundTint="@color/mw_surface"
+            app:fabCustomSize="44dp"
+            app:maxImageSize="20dp"
             app:srcCompat="@drawable/ic_fit_markers"
-            app:tint="@color/white" />
-
-
-        <com.google.android.material.floatingactionbutton.FloatingActionButton
-            android:id="@+id/fab_refresh"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_marginBottom="12dp"
-            android:contentDescription="@string/map_refresh_desc"
-            app:backgroundTint="@color/mw_primary_dark"
-            app:fabSize="mini"
-            app:srcCompat="@drawable/ic_refresh"
-            app:tint="@color/white" />
+            app:tint="@color/mw_primary_dark" />
 
         <com.google.android.material.floatingactionbutton.FloatingActionButton
             android:id="@+id/fab_report"
@@ -273,6 +276,8 @@
             android:layout_height="wrap_content"
             android:contentDescription="@string/map_quick_report_desc"
             app:backgroundTint="@color/mw_accent_dark"
+            app:fabCustomSize="50dp"
+            app:maxImageSize="22dp"
             app:srcCompat="@drawable/ic_nav_report"
             app:tint="@color/white" />
     </LinearLayout>

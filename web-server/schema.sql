@@ -23,7 +23,7 @@ CREATE TABLE IF NOT EXISTS reports (
   INDEX idx_reported_at (reported_at)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
--- Seed 6 realistic Malaysian sample reports around UiTM Cawangan Perlis (Arau, Perlis)
+-- Seed 5 realistic sample reports around Arau, Perlis
 INSERT INTO reports (
   username,
   reported_at,
@@ -36,7 +36,7 @@ INSERT INTO reports (
 ) VALUES
 (
   'Aina Sofea',
-  '2026-11-28 09:15:00',
+  '2026-12-01 09:15:00',
   'Samsung SM-A546E (Android 14) | MeowWoofMap/1.0',
   'Pasar Malam Arau, Perlis',
   6.4309000,
@@ -46,7 +46,7 @@ INSERT INTO reports (
 ),
 (
   'Hakim Daniel',
-  '2026-11-28 10:40:00',
+  '2026-12-01 11:30:00',
   'Xiaomi 23049PCD8G (Android 14) | MeowWoofMap/1.0',
   'Main Gate, UiTM Cawangan Perlis, Arau',
   6.4485000,
@@ -56,7 +56,7 @@ INSERT INTO reports (
 ),
 (
   'Nurul Huda',
-  '2026-11-28 12:20:00',
+  '2026-12-01 14:20:00',
   'OPPO CPH2565 (Android 14) | MeowWoofMap/1.0',
   'Kompleks Star Cafeteria, UiTM Arau',
   6.4472000,
@@ -66,7 +66,7 @@ INSERT INTO reports (
 ),
 (
   'Faris Iskandar',
-  '2026-11-28 14:05:00',
+  '2026-12-01 17:05:00',
   'vivo V2312 (Android 14) | MeowWoofMap/1.0',
   'Kolej Cempaka, UiTM Arau, Perlis',
   6.4459000,
@@ -76,21 +76,11 @@ INSERT INTO reports (
 ),
 (
   'Siti Mariam',
-  '2026-11-28 15:30:00',
+  '2026-12-01 19:40:00',
   'Google Pixel 7 (Android 15) | MeowWoofMap/1.0',
-  'Pekan Arau, Perlis',
-  6.4297000,
-  100.2698000,
-  'Up for Adoption',
-  '[Cat] Healthy 4-month-old calico kitten, litter-trained and first vaccine completed. Contact 012-3456789 (Mariam) to adopt.'
-),
-(
-  'Danish Haikal',
-  '2026-11-28 17:10:00',
-  'realme RMX3771 (Android 14) | MeowWoofMap/1.0',
   'C-Mart Arau, Perlis',
   6.4326000,
   100.2749000,
   'Up for Adoption',
-  '[Dog] Friendly 5-month-old brown local puppy, energetic and good with people. Contact 013-9876543 (Danish) for foster or adoption.'
+  '[Cat] Healthy 4-month-old calico kitten, litter-trained and first vaccine completed. Contact 012-3456789 (Mariam) to adopt.'
 );

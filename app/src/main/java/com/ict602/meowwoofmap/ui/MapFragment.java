@@ -163,7 +163,6 @@ public class MapFragment extends Fragment implements OnMapReadyCallback {
 
         MaterialButton retryButton = view.findViewById(R.id.btn_map_retry);
         FloatingActionButton fabMyLocation = view.findViewById(R.id.fab_my_location);
-        FloatingActionButton fabRefresh = view.findViewById(R.id.fab_refresh);
         FloatingActionButton fabFitMarkers = view.findViewById(R.id.fab_fit_markers);
         FloatingActionButton fabReport = view.findViewById(R.id.fab_report);
         ChipGroup chipGroupFilter = view.findViewById(R.id.chip_group_filter);
@@ -208,7 +207,6 @@ public class MapFragment extends Fragment implements OnMapReadyCallback {
         });
 
         retryButton.setOnClickListener(v -> loadReportsFromServer());
-        fabRefresh.setOnClickListener(v -> loadReportsFromServer());
         fabFitMarkers.setOnClickListener(v -> fitAllMarkers());
         fabMyLocation.setOnClickListener(v -> handleMyLocationClick());
         fabReport.setOnClickListener(v -> {
